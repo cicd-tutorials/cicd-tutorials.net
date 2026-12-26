@@ -24,6 +24,8 @@ nav:
       - ./tutorials/jenkins/build-status-pipelines/README.md
       - ./tutorials/jenkins/parallel-robot-pipeline/README.md
       - ./tutorials/jenkins/sonarqube-jenkins/README.md
+  - RPM:
+      - ./tutorials/rpm/local-repository/README.md
 not_in_nav: |
   assets/README.md
 
